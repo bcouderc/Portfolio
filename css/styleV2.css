@@ -40,6 +40,10 @@ h3, p {
   color: var(--grise);
 }
 
+h3 {
+  margin: 0px 15px;
+}
+
 p {
   text-align: justify;
   margin: 10px 15px;
@@ -105,7 +109,60 @@ body {
   height: auto;
 }
 
-#pdp {
+#navigation {
+  display: flex;
+  flex-direction: row;
+  height: 100px;
+  width: 100vw;
+  justify-content: space-between;
+}
+
+.menuNav {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  flex: 1;
+}
+
+.arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100px;
+  width: 100px;
+  border: solid 2px var(--grise);
+  border-radius: 100%;
+}
+.arrow img {
+  width: auto;
+  height: 50px;
+}
+
+.zoneLeft {
+  display: flex;
+  flex: 3;
+}
+
+.zoneCentrale, .zoneRight {
+  display: flex;
+  flex-direction: column;
+  height: 100px;
+  flex: 3;
+}
+.zoneCentrale div > p, .zoneRight div > p {
+  min-height: 20px;
+}
+
+.div1, .div2 {
+  width: auto;
+  height: 50px;
+}
+
+.div1 {
+  border-bottom: solid 2px var(--grise);
+}
+
+#pdpContent {
   display: flex;
   justify-content: center;
   color: var(--white);
@@ -114,6 +171,35 @@ body {
   position: fixed;
   width: 100%;
   bottom: 0;
+}
+
+#titleContent h2 {
+  color: var(--or);
+}
+
+#contenaire {
+  display: flex;
+  flex-direction: column;
+  width: auto;
+  min-height: 35vh;
+}
+
+#navContent, #titleContent, #expCompContent, #navItems, #pdpContent {
+  display: flex;
+  flex-basis: auto;
+}
+
+#expCompContent {
+  display: flex;
+  flex-direction: row;
+}
+
+#experience, #competences {
+  flex-direction: column;
+}
+
+#experience, #competences li {
+  color: var(--white);
 }
 
 @media all and (min-width: 300px) {
@@ -172,7 +258,6 @@ body {
     align-items: center;
     position: relative;
     height: 50px;
-    padding: 0 20px;
   }
   #mainHeader img {
     position: absolute;

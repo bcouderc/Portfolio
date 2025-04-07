@@ -1,29 +1,7 @@
 //Polices
 @import url('https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Zen+Dots&family=Zen+Kaku+Gothic+Antique&display=swap');
-:root {
-    --black: #333;
-    --blackGreen: #133133;
-    
-    --darkBlue:#19354d;
-    --or: rgb(235, 180, 44);
-    --shadowW : rgba(255, 255, 255, 0.15);
-    --white: #FFF;
-    --grise:#bbbbbb;
-    --fond : #404040;
 
-    --degrad1:#202020;
-    --degrad2:#6D6D6D;
-
-    --colorTest1: #53898D;
-    --colorTest2: #2F6265;
-    --colorTest3: #133234;
-    --colorTest4: #164C50;
-    --colorTest5: #0D3C3F;
-    --colorTest6: #341513;
-    --colorTest7: #562724;
-    --colorTest8: #341322;
-    box-sizing: border-box;
-}
+@import "utils/_variables.scss";
 
 *, *:before, *:after{
     box-sizing: inherit;
@@ -41,6 +19,9 @@ h1, h2 {
 h3, p{
     font-size: 0.8rem;
     color: var(--grise);
+}
+h3{
+    margin: 0px 15px;
 }
 
 p{
@@ -66,69 +47,11 @@ body {
     //background-color: var(--degrad1);
 }
 
-#mainHeader{
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    align-items: center;
-
-    & #mainNav{
-        display: flex;
-        justify-content: flex-end;
-        gap: 20px;
-
-        & li{
-            display: inline-block;
-        }
-
-        & a{
-            color: var(--or);
-            padding-left: 30px;
-            text-decoration: none;
-            font-size: 2em;
-        }
-
-        & a:hover{
-            color: var(--white);
-            text-shadow: 3px 3px 2px var(--black);
-        }
-    }
-}
-
-//début Section pageBarre
-#imgPortrait img{
-    border-radius: 20px;
-    box-shadow: 4px 4px 5px var(--black);
-    width: 300px;
-    height: auto;
-}
-
-#imgRsxSociaux {
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-    position: fixed;
-    width: 100%;
-    bottom: 30px;
-
-    & img {
-        border-radius: 10px;
-        box-shadow: 4px 4px 5px var(--black);
-        width: 40px;
-        height: auto;
-    }
-}
-
-// Code du Footer
-#pdp {
-    display: flex;
-    justify-content: center;
-    color: var(--white);
-    font-family: "Zen dots", monospace, Verdana, sans-serif;
-    font-size: 0.50rem;
-    position: fixed;
-    width: 100%;
-    bottom: 0;
-}
+@import "modules/_mainHeader.scss";
+@import "modules/_rsxSociaux.scss";
+@import "modules/_navItems.scss";
+@import "modules/_pdp.scss";
+@import "modules/_experiences.scss";
 
 // Ici commence la version responsive
 @media all and (min-width: 300px) {
@@ -193,7 +116,6 @@ body {
         align-items: center;
         position: relative;
         height: 50px;
-        padding: 0 20px;
 
         & img{
             position: absolute;

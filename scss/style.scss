@@ -1,8 +1,9 @@
 // Polices
 @import url('https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Zen+Dots&display=swap');
 
+/*variables css déclarée directement dans le code Sass*/
 :root {
-    --black: #333;
+    --black: #333333;
     --blackGreen: #133133;
     --darkBlue:#19354d;
     --or: #EBB42C;
@@ -199,6 +200,7 @@ h1, h2, h3{
     }
 }
 
+//ICI COMMENCE LA MISE EN PAGE DES EXPERIENCE PROFESSIONNELLES
 // page expériences professionnelles
 #mainExperiences{
     display: grid;
@@ -222,6 +224,41 @@ h1, h2, h3{
     display: flex;
     justify-content: center;
 }
+
+//Menu de navigation
+#navigation {
+    display:flex;
+    flex-direction:row;
+    height:200px;
+    width:250px;
+    justify-content: space-between;
+  }
+  .arrow{
+    height: 100px;
+    width:100px;
+    border: solid 1px var(--grise);
+    border-radius : 100%;
+  }
+  .barre-centrale{
+    display: flex;
+    flex-direction:column;
+    width:50px;
+
+    & div > p{
+        visibility : hidden;
+    }
+  }
+  .div1, .div2{
+    width:auto;
+    height:auto;
+  }
+  .div1{
+    border-bottom:solid 1px var(--grise);
+  }
+
+//ICI SE TERMINE LA MISE EN PAGE DES EXPERIENCE PROFESSIONNELLES
+
+
 
 // Pied de page
 #pdp {
